@@ -1,0 +1,17 @@
+# Local files excluded from Git
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
+*.bak-*
+~$*
+.DS_Store
+Thumbs.db
+/.omo/
